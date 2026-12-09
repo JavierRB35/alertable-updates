@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.julian.panicbutton",
-  "versionName": "1.5.1",
-  "versionCode": 151,
-  "apkUrl": "https://github.com/JavierRB35/alertable-updates/releases/download/v1.5.1/AlertaBLE-v1.5.1.apk",
-  "apkSha256": "ba5de45703f0b99939481d8df86c68a88919d2eb191bcac24af0e1f546feb725",
-  "apkSize": 5193924,
-  "notes": "Versión de prueba del sistema de actualizaciones. No cambia nada del funcionamiento: contactos, botones y ajustes se conservan y la vigilancia se reactiva sola tras instalar."
+  "versionName": "1.5.2",
+  "versionCode": 152,
+  "apkUrl": "https://github.com/JavierRB35/alertable-updates/releases/download/v1.5.2/AlertaBLE-v1.5.2.apk",
+  "apkSha256": "8d93d9b28613600c3c6a9aed8f71888508d53fed47caa82c743001f98cff6628",
+  "apkSize": 5194216,
+  "notes": "El SMS de alerta ahora indica el número al que hay que llamar («Llama al +34…»), tomado de Configuración, Identidad de origen. Si no hay número configurado, el texto sigue como antes."
 }
