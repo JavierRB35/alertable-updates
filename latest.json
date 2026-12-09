@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.julian.panicbutton",
-  "versionName": "1.5.0",
-  "versionCode": 150,
-  "apkUrl": "https://github.com/JavierRB35/alertable-updates/releases/download/v1.5.0/AlertaBLE-v1.5.0.apk",
-  "apkSha256": "027f399b1dd1d7945e7487fcfb51929852c8acd8fd447daae22a2cf251ab0ed8",
-  "apkSize": 5193916,
-  "notes": "Primera versión del canal oficial: AlertaBLE se actualiza desde la propia app y comprueba la firma antes de instalar. Nuevo aspecto más claro, contestar en altavoz, respuesta OK por SMS, contacto responsable y duración máxima de llamada."
+  "versionName": "1.5.1",
+  "versionCode": 151,
+  "apkUrl": "https://github.com/JavierRB35/alertable-updates/releases/download/v1.5.1/AlertaBLE-v1.5.1.apk",
+  "apkSha256": "ba5de45703f0b99939481d8df86c68a88919d2eb191bcac24af0e1f546feb725",
+  "apkSize": 5193924,
+  "notes": "Versión de prueba del sistema de actualizaciones. No cambia nada del funcionamiento: contactos, botones y ajustes se conservan y la vigilancia se reactiva sola tras instalar."
 }
