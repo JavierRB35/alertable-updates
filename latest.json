@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.julian.panicbutton",
-  "versionName": "1.5.2",
-  "versionCode": 152,
-  "apkUrl": "https://github.com/JavierRB35/alertable-updates/releases/download/v1.5.2/AlertaBLE-v1.5.2.apk",
-  "apkSha256": "8d93d9b28613600c3c6a9aed8f71888508d53fed47caa82c743001f98cff6628",
-  "apkSize": 5194216,
-  "notes": "El SMS de alerta ahora indica el número al que hay que llamar («Llama al +34…»), tomado de Configuración, Identidad de origen. Si no hay número configurado, el texto sigue como antes."
+  "versionName": "1.6.0",
+  "versionCode": 160,
+  "apkUrl": "https://github.com/JavierRB35/alertable-updates/releases/download/v1.6.0/AlertaBLE-v1.6.0.apk",
+  "apkSha256": "6a7d54bb585dbd245ba1d9a62018e70db5794e49951b9e212817fe200bd2531a",
+  "apkSize": 5671076,
+  "notes": "Mensaje diario o semanal para decir a la familia si el botón funciona y cuánta pila le queda. Si algo falla, se explica con palabras sencillas. Para parar las llamadas hay que responder solo VOY. Si nadie confirma, se vuelve a llamar. Si no hay ubicación, se avisa y se envía el domicilio que hayas escrito."
 }
