@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.julian.panicbutton",
-  "versionName": "1.7.0",
-  "versionCode": 170,
-  "apkUrl": "https://github.com/JavierRB35/alertable-updates/releases/download/v1.7.0/AlertaBLE-v1.7.0.apk",
-  "apkSha256": "5a3d7a06a47a2721084ef56b34d6e909efd4e327f5a955305b4833fc6b7e2f16",
-  "apkSize": 5493485,
-  "notes": "Nuevo botón «Pedir ayuda» para la pantalla de inicio: tres toques seguidos avisan igual que el botón físico. Ya no hace falta responder VOY: la app deja de leer los SMS para que Android no bloquee su instalación. Al terminar las llamadas, el móvil avisa por voz."
+  "versionName": "1.7.1",
+  "versionCode": 171,
+  "apkUrl": "https://github.com/JavierRB35/alertable-updates/releases/download/v1.7.1/AlertaBLE-v1.7.1.apk",
+  "apkSha256": "13a0d6ab8667ac407d8b4b691df556aef59f64cc063c7c62ca32a8e24aa1f86b",
+  "apkSize": 5498109,
+  "notes": "Las actualizaciones pueden instalarse solas, con el móvil en reposo y nunca durante una alerta. Para activarlo: Configuración, Actualizaciones, «Permitir que se instalen solas». Los avisos, botones y ajustes no cambian."
 }
